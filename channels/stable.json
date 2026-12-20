@@ -3,6 +3,31 @@
   "channel": "stable",
   "arch": "windows-x64",
   "minBuild": 10240,
-  "version": null,
-  "files": {}
+  "version": "0.2.0",
+  "files": {
+    "Setup.exe": {
+      "size": 4298973,
+      "sha256": "d7a30241019c164a8823fb9878edce074f081d4af79d4fb13c7c118efbebdf32",
+      "signature": "chgUm7R6hutv/BuqMBr0t008rIvFFo1Pm3EEnnG2hoHxfdadz/5tyeJVcG+F6vozVoP7BTjoR/t+XEHgpvahXSWkFwiio22jVzolhOa4Hdy7Ij3XQcpSpwV/t3G9GGsMpGc/ARXS6TY4Al/5fb8uI1DrD8LfuN8///QibuEAzWSG3PGqi5aR4pGmZjTpuQs66vEDdCbepFf5yFuJr31//IW7LSO1dClqDuNRJOEeihuyUpAgCwfIqMsvyJ9uJg6qD/dOU4xovaalXho7RtNC+VkMz8yeszMtIz0cxIqeB/QY3amXUnKfTVj6KLUn3sIK7AEue0n92nZ9kw01qMV64PFxarXIwXV4RmXFxM+j5lTbeRjR7daZ+5YvXw86TDA9wwMEgPRX5ecUazCtymUyxscUb7pjXvJF1T4Vc5NSZy9kPjLt+U94m8CGZsKIcDzCKojmuSFQZ+iZwFr32BKpQ3kdkrWgEEAL6T0Y9avIwvcLmCqq8HoVxyeJxuFz6qAm",
+      "url": "https://github.com/Tylerpro09/Aero-Updates/releases/download/v0.2.0/Setup.exe"
+    },
+    "Aero.exe": {
+      "size": 963584,
+      "sha256": "49fb2c573199866c270637bfa732ba96ec47336c1e304443d1aa8044193e5032",
+      "signature": "ERVNtXD8H5jl+9D7clO4Xzgb7BbLDvCheg3pINiOEXJ23PxWArNzRDAS1sEY36V48mP4u8offV+sWpfjJ5NobcBsyRV5/+fScQewZAsKsMb4vCGHwW8756gVuqHhU0cJrphegLHaGdej8ngk8BzjhTl5Flyv2wmYL2Sog7/OoO++CuLlyEQL7GxsbfF9N8KhHcUC4QHhWJgmV2LGsqHgBnlI/xG6ERNit1YCKmnxU1hC8yaMBhnrENQ2PBXE1/4ANME6sp7sEK5GQKhAHeAFx36uFq0vme4m2EvzPISgyklxSalaSEm5N0ecfaguR9v6GAPlk1ECZGJof9zEZtLVvep75g+uVN+zmGZv0fOHm1VRgcW2ulNXpB5ww63/TXLu8cD3PbUrFByxw7jBkNZXSlR+96xQUuVbvvbst4SPxoOW86YaOZ5UAIAj34t6ZttQQUSfgC3PudgB5BdS/lDlUub8IGc9A95TckmHrdev3Tywv5de04GZrcOrj9ONzcIp",
+      "url": "https://github.com/Tylerpro09/Aero-Updates/releases/download/v0.2.0/Aero.exe"
+    },
+    "AeroUpdater.exe": {
+      "size": 15872,
+      "sha256": "49f9fed9078f8662ba00997365421f2898fd71fad30f96fbaaafa11cb51efc8a",
+      "signature": "bAk/870JiZKp0CDjCCR1JPkR9TR0ARk1LEqA0oMeSv+sxoXnHc8Xh/TIipgySJhOlx08SMErmZ3YcsVKbGVC/2WTr0OrdBG0S/Ihao3fB/6W/prIhbhh/jkAYred+VU9cRS2k/ZFo4e+SKWSBEWXDE/JdFvx9iP3TVM5Ld56DuInpvZTdziy+g6GNuMaaI78y8z59BhupWwRibxrH/KAxIKa2njYhNGG3M8BSJlQ9gyJPqf8YfnOtTP3EvrVg+Ts2KagqeEK9hWv2415xpoKvu3Iw2AkqkP7vzLZMJRdC/7rSReEwjAMEE7Tqc10S6n9VIylMx2WXoSVHxsYMcl09XxirhUmDTTDtQeC/2YMjNQKMFc038j7fZB5DGb2x3vpwccoAS8dq9GkDHgIuYd428K+Dwfw7qpiNiuLaUIPlMgqtiXIVgVDBmuW/H/eCCg8e4unU2bp7kI7o4R5vpKOco0N/mElUiDMtsw4EkvLSo2BCfnUfTpCi764YOEoGmw8",
+      "url": "https://github.com/Tylerpro09/Aero-Updates/releases/download/v0.2.0/AeroUpdater.exe"
+    },
+    "Aero-Portable.zip": {
+      "size": 436672,
+      "sha256": "64c0123322a337ddd5f554126d1ebe9ffe361438173dcf35651439349cef81f6",
+      "signature": "Z026OEsi4/mm3ENgX1dMZOCNNT7YssKK/pNnPlPUcFSlFv88o6b+Q78aetL3nT7Sz5UfBuZXZOgHjqlgmjfIJvqXNdJ215V0wuBcRQN6K5sdcDvSXTiidQiAh0A6s9Op7DRP0TPRhUbGyAsA/8ujGrr+hAD+CafQfwYJBCdRLtTdcwGSITP35/TpLjAj0b59xsQf1jXiPlfF7o+UTxpv2yfWfRsiKA0/6fWZucmV5q4kKqzY8oTS2/zKWOB/ZjboR5m0vaAD0gZHztW0bYTfcHjG2mZKMP0I0Rg0zno7A78ljueGeeKJJ3ZrDejVMS3rUF9J9Fj3eQ2lbdskik4zpawO1fZut9/68a7AkESCIw3oC4ATVoIhjhGx0KOR28X+nNMU0K04py1oxnsLAWxkfyPdvNGCFRUyRAlqnS8BehMXP9D0oReu+/0SJPhZws6G1TPPgjfGQhIEpUbec6ELmZpODwJtSz1d9cnL9+W1DXOM91pgChjYmrmStzz/lzGg",
+      "url": "https://github.com/Tylerpro09/Aero-Updates/releases/download/v0.2.0/Aero-Portable.zip"
+    }
+  }
 }
