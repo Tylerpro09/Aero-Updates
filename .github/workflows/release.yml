@@ -19,7 +19,20 @@ jobs:
     runs-on: windows-2022
     environment: production
     steps:
+      - name: Comprobar si ya existe la publicación
+        id: gate
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          $tag = if ($env:GITHUB_EVENT_NAME -eq 'push') { $env:GITHUB_REF_NAME } else { "v$env:INPUT_VERSION" }
+          if ($tag -cnotmatch '^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$') { throw 'Etiqueta inválida' }
+          $tags = gh api "repos/$env:GITHUB_REPOSITORY/releases" --paginate --jq '.[].tag_name'
+          if ($LASTEXITCODE) { throw 'No se pudieron consultar las versiones' }
+          if ($tags -contains $tag) { "skip=true" >> $env:GITHUB_OUTPUT }
       - name: Validar versión y revisión privada
+        if: steps.gate.outputs.skip != 'true'
         shell: pwsh
         env:
           INPUT_VERSION: ${{ inputs.version }}
@@ -29,12 +42,14 @@ jobs:
           if ($v -cnotmatch '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$' -or $env:SOURCE_SHA -notmatch '^[0-9a-f]{40}$') {throw 'Versión o revisión sin autorizar'}
           "AERO_VERSION=$v" >> $env:GITHUB_ENV
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        if: steps.gate.outputs.skip != 'true'
         with:
           repository: ${{ vars.AERO_SOURCE_REPO }}
           ref: ${{ vars.AERO_SOURCE_SHA }}
           token: ${{ secrets.AERO_SOURCE_READ }}
           persist-credentials: false
       - name: Compilar y publicar paquetes firmados
+        if: steps.gate.outputs.skip != 'true'
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
