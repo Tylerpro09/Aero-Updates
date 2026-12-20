@@ -1,0 +1,42 @@
+name: Publicar Aero
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        required: true
+        type: string
+        description: Versión estable del código privado sin v
+permissions:
+  contents: write
+concurrency:
+  group: aero-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'Tylerpro09/Aero-Updates' && github.actor == 'Tylerpro09' && (github.event_name == 'push' || github.ref == 'refs/heads/main')
+    runs-on: windows-2022
+    environment: production
+    steps:
+      - name: Validar versión y revisión privada
+        shell: pwsh
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          SOURCE_SHA: ${{ vars.AERO_SOURCE_SHA }}
+        run: |
+          $v = if ($env:GITHUB_EVENT_NAME -eq 'push') { $env:GITHUB_REF_NAME.Substring(1) } else { $env:INPUT_VERSION }
+          if ($v -cnotmatch '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$' -or $env:SOURCE_SHA -notmatch '^[0-9a-f]{40}$') {throw 'Versión o revisión sin autorizar'}
+          "AERO_VERSION=$v" >> $env:GITHUB_ENV
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: ${{ vars.AERO_SOURCE_REPO }}
+          ref: ${{ vars.AERO_SOURCE_SHA }}
+          token: ${{ secrets.AERO_SOURCE_READ }}
+          persist-credentials: false
+      - name: Compilar y publicar paquetes firmados
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AERO_SIGNING_XML_B64: ${{ secrets.AERO_SIGNING_XML_B64 }}
+        run: ./Publish-Update.ps1 -Version $env:AERO_VERSION
