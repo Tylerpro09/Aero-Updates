@@ -2,5 +2,11 @@
   "channel": "beta",
   "schema": 1,
   "version": null,
-  "files": {}
+  "files": {},
+  "arch": "windows-x64",
+  "minBuild": 10240,
+  "profile": null,
+  "build": null,
+  "published": null,
+  "notes": null
 }

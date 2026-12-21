@@ -29,5 +29,10 @@
       "signature": "Z026OEsi4/mm3ENgX1dMZOCNNT7YssKK/pNnPlPUcFSlFv88o6b+Q78aetL3nT7Sz5UfBuZXZOgHjqlgmjfIJvqXNdJ215V0wuBcRQN6K5sdcDvSXTiidQiAh0A6s9Op7DRP0TPRhUbGyAsA/8ujGrr+hAD+CafQfwYJBCdRLtTdcwGSITP35/TpLjAj0b59xsQf1jXiPlfF7o+UTxpv2yfWfRsiKA0/6fWZucmV5q4kKqzY8oTS2/zKWOB/ZjboR5m0vaAD0gZHztW0bYTfcHjG2mZKMP0I0Rg0zno7A78ljueGeeKJJ3ZrDejVMS3rUF9J9Fj3eQ2lbdskik4zpawO1fZut9/68a7AkESCIw3oC4ATVoIhjhGx0KOR28X+nNMU0K04py1oxnsLAWxkfyPdvNGCFRUyRAlqnS8BehMXP9D0oReu+/0SJPhZws6G1TPPgjfGQhIEpUbec6ELmZpODwJtSz1d9cnL9+W1DXOM91pgChjYmrmStzz/lzGg",
       "url": "https://github.com/Tylerpro09/Aero-Updates/releases/download/v0.2.0/Aero-Portable.zip"
     }
-  }
+  },
+  "build": "v0.2.0",
+  "published": "2026-12-20T05:06:25Z",
+  "notes": "Aero estable para Windows x64. Compilación anterior al selector de canales.",
+  "profile": 1,
+  "channelUI": false
 }

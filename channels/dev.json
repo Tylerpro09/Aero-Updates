@@ -31,5 +31,10 @@
     }
   },
   "source": "https://github.com/Tylerpro09/aero-code/commit/83245c92c286f4c303c254a224289a44366b5faa",
-  "authenticode": false
+  "authenticode": false,
+  "build": "v0.2.0+dev.83245c9",
+  "published": "2026-12-21T02:13:36Z",
+  "notes": "14 páginas internas. Compilación anterior al selector de canales.",
+  "profile": 1,
+  "channelUI": false
 }
